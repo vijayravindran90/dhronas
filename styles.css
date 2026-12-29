@@ -812,3 +812,21 @@ h1 em .w > span, h2 em .w > span {
 .art-front { display: flex; }
 .art-front .art-turn { display: flex; flex-direction: column; }
 .art-frame { flex: 1 0 auto; }
+
+/* ============ Company details, legal links and legal pages ============ */
+.company-card { margin-top: 16px; padding: 22px; border-radius: var(--radius); }
+.company-card h3 { margin: 0 0 12px; font-size: 16px; }
+.company-card dl { margin: 0; display: grid; gap: 10px; font-size: 14px; }
+.company-card dt { color: var(--ink-3); }
+.company-card dd { margin: 0; color: var(--ink-2); overflow-wrap: anywhere; }
+.footer-legal { display: flex; gap: 20px; }
+.footer-legal a:hover { color: var(--ink); }
+.legal { width: min(760px, 100% - 32px); margin-inline: auto; padding: 150px 0 90px; color: var(--ink-2); line-height: 1.75; }
+.legal h1 { margin: 0; color: var(--ink); font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 7vw, 64px); line-height: 1.05; }
+.legal h2 { max-width: none; margin: 40px 0 10px; color: var(--ink); font-family: var(--sans); font-size: 20px; font-weight: 600; line-height: 1.3; letter-spacing: 0; }
+.legal p, .legal ul { margin: 0 0 12px; }
+.legal ul { padding-left: 22px; }
+.legal li { margin-bottom: 6px; }
+.legal b { color: var(--ink); }
+.legal a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.legal .legal-date { margin: 10px 0 28px; color: var(--ink-3); font-size: 14px; }
