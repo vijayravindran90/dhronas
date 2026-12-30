@@ -416,6 +416,7 @@ h1 em .w > span, h2 em .w > span {
 .field label.fixed { transform: translateY(-10px) scale(.78); color: var(--ink-2); }
 .field.invalid input, .field.invalid textarea { border-color: rgba(248,113,113,0.7); }
 .form-note { margin: 0; font-size: 13px; color: var(--ink-3); text-align: center; transition: color .3s; }
+.donate-note { margin-top: 20px; text-align: left; }
 .form-note.ok { color: var(--emerald); }
 .form-note.err { color: #fca5a5; }
 

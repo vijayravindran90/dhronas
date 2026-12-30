@@ -200,6 +200,10 @@
   /* ---------- Contact form -> email ---------- */
   const form = document.getElementById("contact-form");
   const note = document.getElementById("form-note");
+  // Links such as "I'd like to donate" choose the matching topic in the form.
+  document.querySelectorAll("a[data-topic]").forEach((a) => {
+    a.addEventListener("click", () => { if (form) form.elements.topic.value = a.dataset.topic; });
+  });
   form?.addEventListener("submit", (e) => {
     e.preventDefault();
     let ok = true;
